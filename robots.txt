@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://anoxico.github.io/sylvia-blog-site/sitemap.xml
